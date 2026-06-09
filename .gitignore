@@ -1,0 +1,10 @@
+node_modules/ 
+admin-portal/node_modules/ 
+.expo/ 
+web-build/ 
+build/ 
+dist/ 
+*.log 
+.DS_Store 
+*.lock
+config.bat
